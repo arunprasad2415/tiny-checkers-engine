@@ -81,7 +81,7 @@ def sr(b,s,d,a,be):
     return a
 def pick(b,s,m):
     if len(m)==1:return m[0][0]
-    BD[0]=12000 if G[0]<12000000 else 2500
+    BD[0]=9000 if G[0]<9000000 else 2500
     best=m[0][0];o=list(m)
     for d in range(1,14):
         NC[0]=0
